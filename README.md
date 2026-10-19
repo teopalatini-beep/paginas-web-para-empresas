@@ -33,9 +33,6 @@ Pequeños comercios, profesionales independientes y pymes que necesitan una web 
 paginas-web-para-empresas/
 ├── index.html              → Portfolio principal
 ├── 05-barberia/              → Demo barbería (HTML/CSS/JS)
-├── 06-cerrajeria-src/        → Demo cerrajería, código fuente (React + Vite)
-├── 06-cerrajeria/             → Build compilado de la cerrajería
-├── 07-iluminacion/            → Demo tienda de iluminación (HTML/CSS/JS)
 ├── 08-air-cover/              → Demo cubiertas premium para aire acondicionado (HTML/CSS/JS)
 ├── buffalos-premium/          → Variante de la demo de barbería
 ├── _archive/                  → Versiones descartadas / en desuso
