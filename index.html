@@ -3,10 +3,17 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>FORJA — Estudio de diseño y desarrollo web</title>
+  <title>Diseño web en Buenos Aires | FORJA</title>
+  <link rel="canonical" href="https://paginas-web-para-empresas.vercel.app/" />
   <meta name="description" content="FORJA. Sitios web a medida para restaurantes, comercios y profesionales, con pedidos por WhatsApp y cobros con Mercado Pago. Diseño y desarrollo, sin plantillas." />
   <meta property="og:type" content="website" />
-  <meta property="og:title" content="FORJA — Estudio de diseño y desarrollo web" />
+  <meta property="og:url" content="https://paginas-web-para-empresas.vercel.app/" />
+  <meta property="og:image" content="https://paginas-web-para-empresas.vercel.app/og.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "ProfessionalService", "name": "FORJA", "url": "https://paginas-web-para-empresas.vercel.app/", "description": "Sitios web a medida para restaurantes, comercios y profesionales, con pedidos por WhatsApp y cobros con Mercado Pago.", "areaServed": "Buenos Aires", "address": {"@type": "PostalAddress", "addressLocality": "Buenos Aires", "addressCountry": "AR"}, "telephone": "+5491151526104", "image": "https://paginas-web-para-empresas.vercel.app/og.jpg"}</script>
+  <meta property="og:title" content="Diseño web en Buenos Aires | FORJA" />
   <meta property="og:description" content="Sitios web a medida que hacen vender: WhatsApp, Mercado Pago y diseño hecho a mano. Desde Buenos Aires." />
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' fill='%23080808'/%3E%3Ctext x='50' y='68' font-family='Georgia,serif' font-size='58' font-weight='700' fill='%23E6E6E6' text-anchor='middle'%3EF%3C/text%3E%3Ccircle cx='78' cy='24' r='7' fill='%23CCFF00'/%3E%3C/svg%3E" type="image/svg+xml" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -74,7 +81,9 @@
     .hero-in{position:relative;z-index:1}
     .eyebrow{display:inline-flex;align-items:center;gap:11px;font-size:.76rem;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:var(--ink-soft)}
     .eyebrow::before{content:"";width:28px;height:1px;background:var(--lime)}
-    .hero h1{font-size:clamp(3.6rem,14vw,10.5rem);margin:.2em 0 0;text-transform:uppercase}
+    .hero h1{font-size:clamp(3.6rem,14vw,10.5rem);text-transform:uppercase}
+    .hero h1 .marca{display:block;margin-top:.2em}
+    .hero h1 .eyebrow{display:flex;width:fit-content;font-family:var(--sans);line-height:1.6;margin-bottom:4px}
     .hero-low{display:flex;justify-content:space-between;align-items:flex-end;gap:40px;flex-wrap:wrap;margin-top:34px;padding-top:28px;border-top:1px solid var(--line-soft)}
     .hero-low p{font-size:clamp(1.02rem,1.6vw,1.28rem);max-width:44ch;min-width:0;color:var(--ink-soft)}
     .hero-actions{display:flex;gap:12px;flex-wrap:wrap}
@@ -237,8 +246,10 @@
   <!-- ===== HERO ===== -->
   <header class="hero" id="top">
     <div class="wrap hero-in">
-      <span class="eyebrow rv" data-es="Estudio de diseño y desarrollo web" data-en="Web design & development studio">Estudio de diseño y desarrollo web</span>
-      <h1 class="rv">Forja</h1>
+      <h1>
+        <span class="eyebrow rv" data-es="Estudio de diseño web en Buenos Aires" data-en="Web design studio in Buenos Aires">Estudio de diseño web en Buenos Aires</span>
+        <span class="marca rv">Forja</span>
+      </h1>
       <div class="hero-low">
         <p class="rv" data-es="Diseñamos y construimos sitios a medida para restaurantes, comercios y profesionales, con pedidos por WhatsApp y cobros con Mercado Pago. Sin plantillas, listos para vender desde el día uno." data-en="We design and build custom sites for restaurants, retailers and professionals, with WhatsApp ordering and Mercado Pago checkout. No templates, ready to sell from day one.">Diseñamos y construimos sitios a medida para restaurantes, comercios y profesionales, con pedidos por WhatsApp y cobros con Mercado Pago. Sin plantillas, listos para vender desde el día uno.</p>
         <div class="hero-actions rv">
@@ -441,7 +452,7 @@
     // ---- Idioma ES/EN ----
     var FORJA_LANG_KEY = "forja_lang";
     var FORJA_TITLE = {
-      es: "FORJA — Estudio de diseño y desarrollo web",
+      es: "Diseño web en Buenos Aires | FORJA",
       en: "FORJA — Web design & development studio"
     };
 
