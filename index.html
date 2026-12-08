@@ -186,6 +186,33 @@
       .about-facts{grid-template-columns:1fr!important}
     }
   </style>
+<!-- medicion -->
+<script>
+(function () {
+  var GA = "G-8S6XTCYW6D";
+  if (/^(localhost$|127\.|192\.168\.|10\.|\[|$)/.test(location.hostname)) return;
+  function cargar(src) { var s = document.createElement('script'); s.defer = true; s.src = src; document.head.appendChild(s); }
+  window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };
+  cargar('/_vercel/insights/script.js');
+  if (!GA) return;
+  window.dataLayer = window.dataLayer || [];
+  window.gtag = function () { dataLayer.push(arguments); };
+  gtag('js', new Date());
+  gtag('config', GA);
+  cargar('https://www.googletagmanager.com/gtag/js?id=' + GA);
+  var whatsapp = /(wa\.me|api\.whatsapp\.com|web\.whatsapp\.com)/;
+  document.addEventListener('click', function (e) {
+    var a = e.target.closest && e.target.closest('a[href]');
+    if (a && whatsapp.test(a.href)) gtag('event', 'whatsapp_click');
+  }, true);
+  var abrir = window.open;
+  window.open = function (url) {
+    if (whatsapp.test(String(url))) gtag('event', 'whatsapp_click');
+    return abrir.apply(window, arguments);
+  };
+})();
+</script>
+<!-- /medicion -->
 </head>
 <body>
 
